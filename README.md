@@ -2,6 +2,8 @@
 
 A personal document Q&A system with RAG (Retrieval-Augmented Generation) capabilities. Upload documents and ask questions to get AI-powered answers with source citations.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/theshauryas1/DocQ-RAG-Agent-Development/blob/main/DocQ_Colab.ipynb)
+
 ![DocQ Screenshot](./docs/screenshot.png)
 
 ## Features
@@ -11,6 +13,7 @@ A personal document Q&A system with RAG (Retrieval-Augmented Generation) capabil
 - 📚 **Source Citations**: Every answer includes document references
 - 💬 **Chat History**: Persistent conversations with session management
 - 🎨 **Modern UI**: Dark mode with glassmorphism design
+- 🌐 **Colab Support**: Run in Google Colab with local Ollama via ngrok
 
 ## Quick Start
 
